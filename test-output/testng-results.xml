@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-15T18:35:00 IST" name="Default suite" finished-at="2025-09-15T18:35:56 IST" duration-ms="55676">
+    <groups>
+    </groups>
+    <test started-at="2025-09-15T18:35:00 IST" name="Default test" finished-at="2025-09-15T18:35:56 IST" duration-ms="55676">
+      <class name="tests.Admintest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:00 IST" name="setUp" finished-at="2025-09-15T18:35:06 IST" duration-ms="5676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndSetup()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:06 IST" name="loginAndSetup" finished-at="2025-09-15T18:35:07 IST" duration-ms="1005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndSetup -->
+        <test-method signature="testLeftMenuCountAndClickAdmin()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:07 IST" name="testLeftMenuCountAndClickAdmin" finished-at="2025-09-15T18:35:10 IST" duration-ms="3483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLeftMenuCountAndClickAdmin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:10 IST" name="tearDown" finished-at="2025-09-15T18:35:11 IST" duration-ms="436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:11 IST" name="setUp" finished-at="2025-09-15T18:35:13 IST" duration-ms="2070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndSetup()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:13 IST" name="loginAndSetup" finished-at="2025-09-15T18:35:15 IST" duration-ms="2563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndSetup -->
+        <test-method signature="testSearchByEnabledStatus()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:15 IST" name="testSearchByEnabledStatus" finished-at="2025-09-15T18:35:19 IST" duration-ms="4003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchByEnabledStatus -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:19 IST" name="tearDown" finished-at="2025-09-15T18:35:19 IST" duration-ms="274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:19 IST" name="setUp" finished-at="2025-09-15T18:35:24 IST" duration-ms="4897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndSetup()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:24 IST" name="loginAndSetup" finished-at="2025-09-15T18:35:25 IST" duration-ms="752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndSetup -->
+        <test-method signature="testSearchByRole()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:25 IST" name="testSearchByRole" finished-at="2025-09-15T18:35:30 IST" duration-ms="5385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchByRole -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:30 IST" name="tearDown" finished-at="2025-09-15T18:35:31 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:31 IST" name="setUp" finished-at="2025-09-15T18:35:35 IST" duration-ms="3978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndSetup()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:35 IST" name="loginAndSetup" finished-at="2025-09-15T18:35:35 IST" duration-ms="719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndSetup -->
+        <test-method signature="testSearchByStatus()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:35 IST" name="testSearchByStatus" finished-at="2025-09-15T18:35:40 IST" duration-ms="4565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchByStatus -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:40 IST" name="tearDown" finished-at="2025-09-15T18:35:40 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:40 IST" name="setUp" finished-at="2025-09-15T18:35:49 IST" duration-ms="8910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndSetup()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:49 IST" name="loginAndSetup" finished-at="2025-09-15T18:35:51 IST" duration-ms="1417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndSetup -->
+        <test-method signature="testSearchByUsername()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:51 IST" name="testSearchByUsername" finished-at="2025-09-15T18:35:55 IST" duration-ms="4559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchByUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Admintest@43c1b556]" started-at="2025-09-15T18:35:55 IST" name="tearDown" finished-at="2025-09-15T18:35:56 IST" duration-ms="308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.Admintest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
